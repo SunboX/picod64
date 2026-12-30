@@ -214,6 +214,10 @@ real 1541 or another drive to hand, whether it works there helps a lot.
    first, firm push is on the bench and not on the encoder ([`hardware/BUILD-NOTES.md`](hardware/BUILD-NOTES.md), step 7).
 5. **Flash the firmware and prepare the card** (below).
 
+For an IEC continuity check, pins 3, 4 and 5 on either DIN socket (J1 or J2) go to
+[TP1, TP2 and TP3 on the board](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fbitbarista%2Fpicod64%2Fblob%2Fmain%2Fhardware%2Fpicod64.kicad_pcb&view=pcb), respectively.
+The [schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fbitbarista%2Fpicod64%2Fblob%2Fmain%2Fhardware%2Fpicod64.kicad_sch&view=schematic) labels those signals `IEC_ATN`, `IEC_CLK` and `IEC_DATA`.
+
 ### Firmware and SD card
 
 - **Flash:** hold the Pico's BOOTSEL (in the case: press the pinhole marked ⤓ with a paperclip),
